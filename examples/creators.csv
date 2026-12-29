@@ -1,0 +1,11 @@
+id,name,handle,platform,niche,followers,avg_views,engagement_rate,email,rate,location,tags,status,last_contacted,notes
+1,Maya Chen,maya.glows,instagram,skincare,85000,42000,4.2,maya@example.com,400.00,"Toronto, Canada",skincare;ugc,booked,2026-12-09,
+2,Diego Ramos,diegofitdaily,tiktok,fitness,210000,180000,6.1,diego@example.com,650.00,"Austin, USA",fitness;home-workout,booked,2026-12-11,
+3,Sara Iqbal,sara.eats,instagram,food,46000,15000,3.8,sara@example.com,220.00,"Lahore, Pakistan",food;recipes,negotiating,2026-12-27,
+4,Tom Becker,tombeckertech,youtube,tech reviews,320000,95000,4.6,tom@example.com,1800.00,"Berlin, Germany",tech;gadgets,replied,2026-12-28,
+5,Aisha Bello,aisha.styles,tiktok,fashion,128000,140000,7.4,aisha@example.com,500.00,"London, UK",fashion;haul,booked,2026-12-14,
+6,Ken Watanabe,kenbuilds,youtube,DIY,54000,21000,3.1,,350.00,"Osaka, Japan",diy,contacted,2026-12-25,
+7,Lena Fischer,lena.mindful,linkedin,productivity,28000,4200,2.6,lena@example.com,300.00,"Munich, Germany",productivity;b2b,contacted,2026-12-21,
+8,Omar Haddad,omar.travels,instagram,travel,920000,9000,0.3,omar@example.com,2500.00,"Dubai, UAE",travel,prospect,,
+9,Priya Nair,priya.codes,x,developer tools,39000,8500,1.9,priya@example.com,180.00,"Bangalore, India",devtools,booked,2026-12-17,
+10,Jonas Lind,jonas.outdoors,facebook,outdoors,67000,6800,1.2,jonas@example.com,200.00,"Oslo, Norway",outdoors;camping,booked,2026-12-04,
